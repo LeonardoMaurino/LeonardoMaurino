@@ -1,21 +1,27 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=LeonardoMaurino.LeonardoMaurino" />
+# Oi, eu sou o Leonardo Maurino 👋
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Leonardo+Maurino;+Be+welcome!+:);" />
-</h1>
+Desenvolvedor de IA e RPA. Gosto de pegar tarefa repetitiva e transformar em automação, de preferência com um LLM no meio e limites claros pra ele não inventar nada.
 
-<h3 align="center">A passionate software developer from Brazil </h3>
+🎓 Bacharel em Sistemas de Informação pela UNESP · MBA em IA no Mackenzie
 
-<br/>
- 
-<div align="center"> 
-  <a href="mailto:leonardo.maurino@unesp.br">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/leonardo-maurino-974829250/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
+## Projetos
 
-</div>
+### [CV_autoAT-S](https://github.com/LeonardoMaurino/CV_autoAT-S)
+Bot em n8n que busca vagas a cada 30 minutos, dá nota de compatibilidade, adapta o currículo com o Claude (sem inventar experiência) e deixa o e-mail pronto pra revisão.
+`n8n` `Docker` `Python` `JavaScript` `MCP` `Claude`
 
-<br/>
+### [MathAR](https://github.com/LeonardoMaurino/hand-controlled-3d-graphs)
+Gráficos 3D controlados com as mãos pela webcam, inspirado nos hologramas do Tony Stark.
+`TypeScript` `React` `Three.js` `MediaPipe`
+
+### [Queimada IEEE RAS](https://github.com/LeonardoMaurino/queimada_IEEE_RAS)
+Jogo feito em equipe em uma semana, num desafio da RAS/IEEE da UNESP de Bauru. Fui o scrum master.
+`Python` `Pygame`
+
+## Ferramentas
+
+**IA:** LangChain, RAG, Claude · **Automação:** n8n, Selenium · **Código:** Python, JavaScript, SQL · **Infra:** Docker, Git
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/leonardo-maurino/)
