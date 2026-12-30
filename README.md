@@ -10,6 +10,10 @@ Desenvolvedor de IA e RPA. Gosto de pegar tarefa repetitiva e transformar em aut
 Bot em n8n que busca vagas a cada 30 minutos, dá nota de compatibilidade, adapta o currículo com o Claude (sem inventar experiência) e deixa o e-mail pronto pra revisão.
 `n8n` `Docker` `Python` `JavaScript` `MCP` `Claude`
 
+### [TecnoHelp](https://github.com/LeonardoMaurino/TecnoHelp)
+Assistente técnico no WhatsApp, feito em equipe: responde dúvidas com base em manuais em PDF e cita o documento de onde tirou a resposta.
+`Python` `Flask` `RAG` `ChromaDB` `Groq` `Node.js`
+
 ### [MathAR](https://github.com/LeonardoMaurino/hand-controlled-3d-graphs)
 Gráficos 3D controlados com as mãos pela webcam, inspirado nos hologramas do Tony Stark.
 `TypeScript` `React` `Three.js` `MediaPipe`
