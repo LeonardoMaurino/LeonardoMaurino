@@ -1,31 +1,12 @@
-# Oi, eu sou o Léo 👋
+<p align="center"><img src="kawaii.svg" width="100%" alt="Leonardo Maurino, desenvolvedor de IA e RPA" /></p>
 
-Desenvolvedor de IA e RPA. Gosto de criar softwares que reduzam meu esforço no dia a dia e coisas interessantes
+<p align="center"><img alt="visitas ao perfil" src="https://visitor-badge.laobi.icu/badge?page_id=LeonardoMaurino.LeonardoMaurino&left_text=visitas&right_color=%23ff7ab8" /></p>
 
-🎓 Bacharel em Sistemas de Informação pela UNESP · MBA em IA no Mackenzie
+<p align="center">🎓 Bacharel em Sistemas de Informação pela UNESP · MBA em IA no Mackenzie</p>
 
-## Projetos
+<table>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/LeonardoMaurino/CV_autoAT-S">CV_autoAT-S</a></h3><p>Bot de vagas em n8n que adapta o currículo com o Claude, sem inventar nada</p><p><code>n8n · Docker · Python · MCP</code></p></td><td width="50%" valign="top"><h3><a href="https://github.com/LeonardoMaurino/TecnoHelp">TecnoHelp</a></h3><p>Assistente no WhatsApp que responde com base em manuais em PDF, feito em equipe</p><p><code>Python · RAG · ChromaDB</code></p></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/LeonardoMaurino/hand-controlled-3d-graphs">MathAR</a></h3><p>Gráficos 3D controlados com as mãos pela webcam</p><p><code>TypeScript · Three.js · MediaPipe</code></p></td><td width="50%" valign="top"><h3><a href="https://github.com/LeonardoMaurino/queimada_IEEE_RAS">Queimada IEEE RAS</a></h3><p>Jogo feito em equipe em uma semana. Fui o scrum master</p><p><code>Python · Pygame</code></p></td></tr>
+</table>
 
-### [CV_autoAT-S](https://github.com/LeonardoMaurino/CV_autoAT-S)
-Bot no n8n que busca vagas, dá nota de compatibilidade, adapta o currículo utilizando o proprio plano Claude utilizando uma ponte em node para evitar custos de API, e deixa o e-mail pronto pra enviar nos rascunhos.
-`n8n` `Docker` `Python` `JavaScript` `MCP` `Claude`
-
-### [TecnoHelp](https://github.com/LeonardoMaurino/TecnoHelp)
-Assistente técnico no WhatsApp, feito em equipe: responde dúvidas com base em manuais em PDF e cita o documento de onde tirou a resposta.
-`Python` `Flask` `RAG` `ChromaDB` `Groq` `Node.js`
-
-### [MathAR](https://github.com/LeonardoMaurino/hand-controlled-3d-graphs)
-Gráficos 3D controlados com as mãos pela webcam, (bem tony stark).
-`TypeScript` `React` `Three.js` `MediaPipe`
-
-### [Queimada IEEE RAS](https://github.com/LeonardoMaurino/queimada_IEEE_RAS)
-Jogo feito em equipe em uma semana, num desafio da RAS/IEEE da UNESP de Bauru. nosso primeiro contato com python, Fui o scrum master.
-`Python` `Pygame`
-
-## Ferramentas
-
-**IA:** LangChain, RAG, Claude · **Automação:** n8n, Selenium · **Código:** Python, JavaScript, SQL · **Infra:** Docker, Git
-
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/leonardo-maurino/)
+<p align="center"><a href="https://www.linkedin.com/in/leonardo-maurino/">LinkedIn</a></p>
