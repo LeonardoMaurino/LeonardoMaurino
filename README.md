@@ -1,4 +1,4 @@
-# Oi, eu sou o Leonardo Maurino 👋
+# Oi, eu sou o Léo 👋
 
 Desenvolvedor de IA e RPA. Gosto de criar softwares que reduzam meu esforço no dia a dia e coisas interessantes
 
