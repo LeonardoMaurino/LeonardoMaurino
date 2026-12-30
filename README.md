@@ -1,4 +1,4 @@
-<p align="center"><img src="navi.svg" width="100%" alt="Leonardo Maurino, desenvolvedor de IA e RPA" /></p>
+<p align="center"><img src="navi-copland.svg" width="100%" alt="Leonardo Maurino, desenvolvedor de IA e RPA" /></p>
 
 <p align="center"><img alt="visitas ao perfil" src="https://visitor-badge.laobi.icu/badge?page_id=LeonardoMaurino.LeonardoMaurino&left_text=visitas&right_color=%2316a34a" /></p>
 
