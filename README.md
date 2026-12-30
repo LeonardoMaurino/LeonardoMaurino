@@ -1,6 +1,6 @@
 # Oi, eu sou o Leonardo Maurino 👋
 
-Desenvolvedor de IA e RPA. Gosto de pegar tarefa repetitiva e transformar em automação, de preferência com um LLM no meio e limites claros pra ele não inventar nada.
+Desenvolvedor de IA e RPA. Gosto de criar softwares que reduzam meu esforço no dia a dia e coisas interessantes
 
 🎓 Bacharel em Sistemas de Informação pela UNESP · MBA em IA no Mackenzie
 
