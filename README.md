@@ -7,8 +7,9 @@ kill@navi:~$ cat eu.txt
 Oi, eu sou o Léo. Desenvolvedor de IA e RPA.
 Gosto de criar softwares que reduzam meu esforço no dia a dia e coisas interessantes.
 
-kill@navi:~$ quem mais está aí?
-lain   mora num container Docker e cuida da parte repetitiva
+kill@navi:~$ ping wired
+4 pacotes enviados, 4 recebidos, 0 perdidos
+todos os sistemas conectados.
 </pre>
 
 <p>🎓 Bacharel em Sistemas de Informação pela UNESP · MBA em IA no Mackenzie</p>
